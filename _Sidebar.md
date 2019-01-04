@@ -6,7 +6,7 @@
       <summary><a href="%E6%95%99%E7%A8%8B">教程</a></summary>
       <blockquote>
         <div><a href="%E5%AE%89%E8%A3%85">安装</a></div>
-        <div><a href="#">简单实例</a></div>
+        <div><a href="%E7%AE%80%E5%8D%95%E5%AE%9E%E4%BE%8B">简单实例</a></div>
         <div><a href="#">播放器集成</a></div>
         <div><a href="#">开发和调试</a></div>
       </blockquote>
