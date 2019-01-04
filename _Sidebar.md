@@ -15,7 +15,7 @@
       <summary><a href="API-%E5%8F%82%E8%80%83">API 参考</a></summary>
       <blockquote>
         <details>
-          <summary><a href="#">BulletScreenEngine</a></summary>
+          <summary><a href="BulletScreenEngine%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
               <summary><a href="#">方法</a></summary>
