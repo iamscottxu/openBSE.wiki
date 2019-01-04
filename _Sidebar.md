@@ -12,7 +12,7 @@
       </blockquote>
     </details>
     <details>
-      <summary><a href="#">API 参考</a></summary>
+      <summary><a href="/API-%E5%8F%82%E8%80%83">API 参考</a></summary>
       <blockquote>
         <details>
           <summary><a href="#">BulletScreenEngine</a></summary>
