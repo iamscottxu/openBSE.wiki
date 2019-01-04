@@ -1,1 +1,1 @@
-——
+© 2018-2019 Scott Xu. All right reserved. | This project is an open source project and it is licensed under the MIT License.
