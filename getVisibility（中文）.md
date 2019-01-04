@@ -1,0 +1,1 @@
+getVisibility（中文）
