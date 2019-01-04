@@ -52,6 +52,7 @@
       </blockquote> 
     </details>
     <div><a href="FAQ%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">FAQ</a></div>
+    <div><a href="%E6%9B%B4%E6%96%B0%E5%8E%86%E5%8F%B2">更新历史</a></div>
   </blockquote>
   <div>English</div>
   <blockquote>
@@ -105,5 +106,6 @@
       </blockquote> 
     </details>
     <div><a href="FAQ-(English)">FAQ</a></div>
+    <div><a href="Update-history">Update history</a></div>
   </blockquote>
 </div>
