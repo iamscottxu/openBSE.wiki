@@ -36,7 +36,7 @@
             <details>
               <summary><a href="%E5%B1%9E%E6%80%A7">属性</a></summary>
               <blockquote>
-                <div><a href="#">option</a></div>
+                <div><a href="option%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">option</a></div>
               </blockquote>
             </details>
           </blockquote>
@@ -89,7 +89,7 @@
             <details>
               <summary><a href="Attributes">Attributes</a></summary>
               <blockquote>
-                <div><a href="#">option</a></div>
+                <div><a href="option-(English)">option</a></div>
               </blockquote>
             </details>
           </blockquote>
