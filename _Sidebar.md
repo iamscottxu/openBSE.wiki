@@ -1,32 +1,30 @@
 <details>
-<summary>API 参考</summary>
+<summary><a href"#">API 参考</a></summary>
   <blockquote>
     <details>
-      <summary>BulletScreenEngine</summary>
+      <summary><a href"#">BulletScreenEngine</a></summary>
       <blockquote>
         <details>
-          <summary>方法</summary>
+          <summary><a href"#">方法</a></summary>
           <ul>
-            <li>addBulletScreen</li>
-            <li>play</li>
-            <li>pause</li>
-            <li>cleanBulletScreenList</li>
-            <li>cleanBulletScreenListOnScreen</li>
-            <li>stop</li>
-            <li>hide</li>
-            <li>show</li>
-            <li>getVisibility</li>
-            <li>getDebugInfo</li>
-            <li>getVersion</li>
+            <li><a href"#">addBulletScreen</a></li>
+            <li><a href"#">play</a></li>
+            <li><a href"#">pause</a></li>
+            <li><a href"#">cleanBulletScreenList</a></li>
+            <li><a href"#">cleanBulletScreenListOnScreen</a></li>
+            <li><a href"#">stop</a></li>
+            <li><a href"#">hide</a></li>
+            <li><a href"#">show</a></li>
+            <li><a href"#">getVisibility</a></li>
+            <li><a href"#">getDebugInfo</a></li>
+            <li><a href"#">getVersion</a></li>
           </ul>
         </details>
         <details>
-          <summary>属性</summary>
-          <blockquote>
-            <ul>
-              <li>option</li>
-            </ul>
-          </blockquote>
+          <summary><a href"#">属性</a></summary>
+          <ul>
+            <li><a href"#">option</a></li>
+          </ul>
         </details>
       </blockquote>
     </details>
