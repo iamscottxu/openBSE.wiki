@@ -51,7 +51,7 @@
         </details>
       </blockquote> 
     </details>
-    <div><a href="#">FAQ</a></div>
+    <div><a href="FAQ%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">FAQ</a></div>
   </blockquote>
   <div>English</div>
   <blockquote>
