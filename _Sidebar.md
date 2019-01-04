@@ -34,7 +34,7 @@
               </blockquote>
             </details>
             <details>
-              <summary><a href="#">属性</a></summary>
+              <summary><a href="%E5%B1%9E%E6%80%A7">属性</a></summary>
               <blockquote>
                 <div><a href="#">option</a></div>
               </blockquote>
