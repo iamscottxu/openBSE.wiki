@@ -68,10 +68,10 @@
       <summary><a href="API-reference">API reference</a></summary>
       <blockquote>
         <details>
-          <summary><a href="#">BulletScreenEngine</a></summary>
+          <summary><a href="BulletScreenEngine-(English)">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href="#">Functions</a></summary>
+              <summary><a href="Functions">Functions</a></summary>
               <blockquote>
                 <div><a href="#">addBulletScreen</a></div>
                 <div><a href="#">play</a></div>
