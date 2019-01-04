@@ -1,9 +1,9 @@
 <div>
-  <div><a href="/%E6%95%99%E7%A8%8B">Home</a></div>
+  <div><a href="%E6%95%99%E7%A8%8B">Home</a></div>
   <div>中文</div>
   <blockquote>
     <details>
-      <summary><a href="/%E6%95%99%E7%A8%8B">教程</a></summary>
+      <summary><a href="%E6%95%99%E7%A8%8B">教程</a></summary>
       <blockquote>
         <div><a href="#">安装</a></div>
         <div><a href="#">简单实例</a></div>
