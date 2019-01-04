@@ -46,7 +46,7 @@
           <blockquote>
             <div><a href="option-%E7%BB%93%E6%9E%84">option 结构</a></div>
             <div><a href="bulletScreen-%E7%BB%93%E6%9E%84">bulletScreen 结构</a></div>
-            <div><a href="#">debugInfo 结构</a></div>
+            <div><a href="debugInfo-%E7%BB%93%E6%9E%84">debugInfo 结构</a></div>
           </blockquote>
         </details>
       </blockquote> 
@@ -56,7 +56,7 @@
   <div>English</div>
   <blockquote>
     <details>
-      <summary><a href="#">Tutorial</a></summary>
+      <summary><a href="Tutorial">Tutorial</a></summary>
       <blockquote>
         <div><a href="#">Installation</a></div>
         <div><a href="#">Simple example</a></div>
@@ -65,7 +65,7 @@
       </blockquote>
     </details>
     <details>
-      <summary><a href="#">API reference</a></summary>
+      <summary><a href="API-reference">API reference</a></summary>
       <blockquote>
         <details>
           <summary><a href="#">BulletScreenEngine</a></summary>
