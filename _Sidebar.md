@@ -18,7 +18,7 @@
           <summary><a href="BulletScreenEngine%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href="#">方法</a></summary>
+              <summary><a href="%E6%96%B9%E6%B3%95">方法</a></summary>
               <blockquote>
                 <div><a href="#">addBulletScreen</a></div>
                 <div><a href="#">play</a></div>
