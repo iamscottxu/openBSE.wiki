@@ -58,10 +58,10 @@
     <details>
       <summary><a href="Tutorial">Tutorial</a></summary>
       <blockquote>
-        <div><a href="#">Installation</a></div>
-        <div><a href="#">Simple example</a></div>
-        <div><a href="#">Integration into Player</a></div>
-        <div><a href="#">Development and debugging</a></div>
+        <div><a href="Installation">Installation</a></div>
+        <div><a href="Simple-example">Simple example</a></div>
+        <div><a href="Integration-into-Player">Integration into Player</a></div>
+        <div><a href="Development-and-debugging">Development and debugging</a></div>
       </blockquote>
     </details>
     <details>
