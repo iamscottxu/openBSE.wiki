@@ -1,0 +1,1 @@
+bulletScreen 结构
