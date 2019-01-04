@@ -20,17 +20,17 @@
             <details>
               <summary><a href="%E6%96%B9%E6%B3%95">方法</a></summary>
               <blockquote>
-                <div><a href="#">addBulletScreen</a></div>
-                <div><a href="#">play</a></div>
-                <div><a href="#">pause</a></div>
-                <div><a href="#">cleanBulletScreenList</a></div>
-                <div><a href="#">cleanBulletScreenListOnScreen</a></div>
-                <div><a href="#">stop</a></div>
-                <div><a href="#">hide</a></div>
-                <div><a href="#">show</a></div>
-                <div><a href="#">getVisibility</a></div>
-                <div><a href="#">getDebugInfo</a></div>
-                <div><a href="#">getVersion</a></div>
+                <div><a href="addBulletScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">addBulletScreen</a></div>
+                <div><a href="play%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">play</a></div>
+                <div><a href="pause%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">pause</a></div>
+                <div><a href="cleanBulletScreenList%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">cleanBulletScreenList</a></div>
+                <div><a href="cleanBulletScreenListOnScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">cleanBulletScreenListOnScreen</a></div>
+                <div><a href="stop%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">stop</a></div>
+                <div><a href="hide%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">hide</a></div>
+                <div><a href="show%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">show</a></div>
+                <div><a href="getVisibility%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVisibility</a></div>
+                <div><a href="getDebugInfo%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getDebugInfo</a></div>
+                <div><a href="getVersion%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVersion</a></div>
               </blockquote>
             </details>
             <details>
