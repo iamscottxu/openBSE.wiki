@@ -87,7 +87,7 @@
               </blockquote>
             </details>
             <details>
-              <summary><a href="#">Attributes</a></summary>
+              <summary><a href="Attributes">Attributes</a></summary>
               <blockquote>
                 <div><a href="#">option</a></div>
               </blockquote>
@@ -95,11 +95,11 @@
           </blockquote>
         </details>
         <details>
-          <summary><a href="#">Structures</a></summary>
+          <summary><a href="Structures">Structures</a></summary>
           <blockquote>
-            <div><a href="#">option Structure</a></div>
-            <div><a href="#">bulletScreen Structure</a></div>
-            <div><a href="#">debugInfo Structure</a></div>
+            <div><a href="option-Structure">option Structure</a></div>
+            <div><a href="bulletScreen-Structure">bulletScreen Structure</a></div>
+            <div><a href="debugInfo-Structure">debugInfo Structure</a></div>
           </blockquote>
         </details>
       </blockquote> 
