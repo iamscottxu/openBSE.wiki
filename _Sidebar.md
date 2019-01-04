@@ -8,7 +8,7 @@
         <div><a href="%E5%AE%89%E8%A3%85">安装</a></div>
         <div><a href="%E7%AE%80%E5%8D%95%E5%AE%9E%E4%BE%8B">简单实例</a></div>
         <div><a href="%E6%92%AD%E6%94%BE%E5%99%A8%E9%9B%86%E6%88%90">播放器集成</a></div>
-        <div><a href="#">开发和调试</a></div>
+        <div><a href="%E5%BC%80%E5%8F%91%E5%92%8C%E8%B0%83%E8%AF%95">开发和调试</a></div>
       </blockquote>
     </details>
     <details>
