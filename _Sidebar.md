@@ -1,0 +1,36 @@
+<details>
+<summary>API 参考</summary>
+  <blockquote>
+    <details>
+      <summary>BulletScreenEngine</summary>
+      <blockquote>
+        <details>
+          <summary>方法</summary>
+          <blockquote>
+            <ul>
+              <li>addBulletScreen</li>
+              <li>play</li>
+              <li>pause</li>
+              <li>cleanBulletScreenList</li>
+              <li>cleanBulletScreenListOnScreen</li>
+              <li>stop</li>
+              <li>hide</li>
+              <li>show</li>
+              <li>getVisibility</li>
+              <li>getDebugInfo</li>
+              <li>getVersion</li>
+            </ul>
+          </blockquote>
+        </details>
+        <details>
+          <summary>属性</summary>
+          <blockquote>
+            <ul>
+              <li>option</li>
+            </ul>
+          </blockquote>
+        </details>
+      </blockquote>
+    </details>
+  </blockquote>
+</details>
