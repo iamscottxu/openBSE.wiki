@@ -73,17 +73,17 @@
             <details>
               <summary><a href="Functions">Functions</a></summary>
               <blockquote>
-                <div><a href="#">addBulletScreen</a></div>
-                <div><a href="#">play</a></div>
-                <div><a href="#">pause</a></div>
-                <div><a href="#">cleanBulletScreenList</a></div>
-                <div><a href="#">cleanBulletScreenListOnScreen</a></div>
-                <div><a href="#">stop</a></div>
-                <div><a href="#">hide</a></div>
-                <div><a href="#">show</a></div>
-                <div><a href="#">getVisibility</a></div>
-                <div><a href="#">getDebugInfo</a></div>
-                <div><a href="#">getVersion</a></div>
+                <div><a href="addBulletScreen-(English)">addBulletScreen</a></div>
+                <div><a href="play-(English)">play</a></div>
+                <div><a href="pause-(English)">pause</a></div>
+                <div><a href="cleanBulletScreenList-(English)">cleanBulletScreenList</a></div>
+                <div><a href="cleanBulletScreenListOnScreen-(English)">cleanBulletScreenListOnScreen</a></div>
+                <div><a href="stop-(English)">stop</a></div>
+                <div><a href="hide-(English)">hide</a></div>
+                <div><a href="show-(English)">show</a></div>
+                <div><a href="getVisibility-(English)">getVisibility</a></div>
+                <div><a href="getDebugInfo-(English)">getDebugInfo</a></div>
+                <div><a href="getVersion-(English)">getVersion</a></div>
               </blockquote>
             </details>
             <details>
