@@ -42,7 +42,7 @@
           </blockquote>
         </details>
         <details>
-          <summary><a href="#">结构</a></summary>
+          <summary><a href="%E7%BB%93%E6%9E%84">结构</a></summary>
           <blockquote>
             <div><a href="#">option 结构</a></div>
             <div><a href="#">bulletScreen 结构</a></div>
