@@ -1,109 +1,109 @@
 <div>
-  <div><a href"/%E6%95%99%E7%A8%8B">Home</a></div>
+  <div><a href="/%E6%95%99%E7%A8%8B">Home</a></div>
   <div>中文</div>
   <blockquote>
     <details>
-      <summary><a href"/%E6%95%99%E7%A8%8B">教程</a></summary>
+      <summary><a href="/%E6%95%99%E7%A8%8B">教程</a></summary>
       <blockquote>
-        <div><a href"#">安装</a></div>
-        <div><a href"#">简单实例</a></div>
-        <div><a href"#">播放器集成</a></div>
-        <div><a href"#">开发和调试</a></div>
+        <div><a href="#">安装</a></div>
+        <div><a href="#">简单实例</a></div>
+        <div><a href="#">播放器集成</a></div>
+        <div><a href="#">开发和调试</a></div>
       </blockquote>
     </details>
     <details>
-      <summary><a href"#">API 参考</a></summary>
+      <summary><a href="#">API 参考</a></summary>
       <blockquote>
         <details>
-          <summary><a href"#">BulletScreenEngine</a></summary>
+          <summary><a href="#">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href"#">方法</a></summary>
+              <summary><a href="#">方法</a></summary>
               <blockquote>
-                <div><a href"#">addBulletScreen</a></div>
-                <div><a href"#">play</a></div>
-                <div><a href"#">pause</a></div>
-                <div><a href"#">cleanBulletScreenList</a></div>
-                <div><a href"#">cleanBulletScreenListOnScreen</a></div>
-                <div><a href"#">stop</a></div>
-                <div><a href"#">hide</a></div>
-                <div><a href"#">show</a></div>
-                <div><a href"#">getVisibility</a></div>
-                <div><a href"#">getDebugInfo</a></div>
-                <div><a href"#">getVersion</a></div>
+                <div><a href="#">addBulletScreen</a></div>
+                <div><a href="#">play</a></div>
+                <div><a href="#">pause</a></div>
+                <div><a href="#">cleanBulletScreenList</a></div>
+                <div><a href="#">cleanBulletScreenListOnScreen</a></div>
+                <div><a href="#">stop</a></div>
+                <div><a href="#">hide</a></div>
+                <div><a href="#">show</a></div>
+                <div><a href="#">getVisibility</a></div>
+                <div><a href="#">getDebugInfo</a></div>
+                <div><a href="#">getVersion</a></div>
               </blockquote>
             </details>
             <details>
-              <summary><a href"#">属性</a></summary>
+              <summary><a href="#">属性</a></summary>
               <blockquote>
-                <div><a href"#">option</a></div>
+                <div><a href="#">option</a></div>
               </blockquote>
             </details>
           </blockquote>
         </details>
         <details>
-          <summary><a href"#">结构</a></summary>
+          <summary><a href="#">结构</a></summary>
           <blockquote>
-            <div><a href"#">option 结构</a></div>
-            <div><a href"#">bulletScreen 结构</a></div>
-            <div><a href"#">debugInfo 结构</a></div>
+            <div><a href="#">option 结构</a></div>
+            <div><a href="#">bulletScreen 结构</a></div>
+            <div><a href="#">debugInfo 结构</a></div>
           </blockquote>
         </details>
       </blockquote> 
     </details>
-    <div><a href"#">FAQ</a></div>
+    <div><a href="#">FAQ</a></div>
   </blockquote>
   <div>English</div>
   <blockquote>
     <details>
-      <summary><a href"#">Tutorial</a></summary>
+      <summary><a href="#">Tutorial</a></summary>
       <blockquote>
-        <div><a href"#">Installation</a></div>
-        <div><a href"#">Simple example</a></div>
-        <div><a href"#">Integration into Player</a></div>
-        <div><a href"#">Development and debugging</a></div>
+        <div><a href="#">Installation</a></div>
+        <div><a href="#">Simple example</a></div>
+        <div><a href="#">Integration into Player</a></div>
+        <div><a href="#">Development and debugging</a></div>
       </blockquote>
     </details>
     <details>
-      <summary><a href"#">API reference</a></summary>
+      <summary><a href="#">API reference</a></summary>
       <blockquote>
         <details>
-          <summary><a href"#">BulletScreenEngine</a></summary>
+          <summary><a href="#">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href"#">Functions</a></summary>
+              <summary><a href="#">Functions</a></summary>
               <blockquote>
-                <div><a href"#">addBulletScreen</a></div>
-                <div><a href"#">play</a></div>
-                <div><a href"#">pause</a></div>
-                <div><a href"#">cleanBulletScreenList</a></div>
-                <div><a href"#">cleanBulletScreenListOnScreen</a></div>
-                <div><a href"#">stop</a></div>
-                <div><a href"#">hide</a></div>
-                <div><a href"#">show</a></div>
-                <div><a href"#">getVisibility</a></div>
-                <div><a href"#">getDebugInfo</a></div>
-                <div><a href"#">getVersion</a></div>
+                <div><a href="#">addBulletScreen</a></div>
+                <div><a href="#">play</a></div>
+                <div><a href="#">pause</a></div>
+                <div><a href="#">cleanBulletScreenList</a></div>
+                <div><a href="#">cleanBulletScreenListOnScreen</a></div>
+                <div><a href="#">stop</a></div>
+                <div><a href="#">hide</a></div>
+                <div><a href="#">show</a></div>
+                <div><a href="#">getVisibility</a></div>
+                <div><a href="#">getDebugInfo</a></div>
+                <div><a href="#">getVersion</a></div>
               </blockquote>
             </details>
             <details>
-              <summary><a href"#">Attributes</a></summary>
+              <summary><a href="#">Attributes</a></summary>
               <blockquote>
-                <div><a href"#">option</a></div>
+                <div><a href="#">option</a></div>
               </blockquote>
             </details>
           </blockquote>
         </details>
         <details>
-          <summary><a href"#">Structures</a></summary>
+          <summary><a href="#">Structures</a></summary>
           <blockquote>
-            <div><a href"#">option Structure</a></div>
-            <div><a href"#">bulletScreen Structure</a></div>
-            <div><a href"#">debugInfo Structure</a></div>
+            <div><a href="#">option Structure</a></div>
+            <div><a href="#">bulletScreen Structure</a></div>
+            <div><a href="#">debugInfo Structure</a></div>
           </blockquote>
         </details>
       </blockquote> 
     </details>
-    <div><a href"#">FAQ</a></div>
+    <div><a href="#">FAQ</a></div>
   </blockquote>
 </div>
