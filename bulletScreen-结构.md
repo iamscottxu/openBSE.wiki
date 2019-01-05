@@ -8,11 +8,11 @@ bulletScreen 结构具有以下字段：
 | - | - | - | - |
 | uuid | 字符型 | 空字符串 | 弹幕的uuid |
 | text | 字符型 | Empty | 弹幕文本 |
-| boxColor | 字符型 | unll | 方框颜色：参照CSS颜色设置方法，为空不显示方框 |
+| boxColor | 字符型 | unll | 方框颜色：参照CSS颜色设置方法，为 null 不显示方框 |
 | speed | 浮点型 | 0.15 | 弹幕速度：单位：像素/毫秒，仅弹幕类型为0、1时有效 |
 | size | 整型 | 19 | 字体大小：单位：像素 |
-| color | 字符型 | null | 弹幕颜色：参照CSS颜色设置方法，为空不显示此弹幕 |
-| borderColor | 字符型 | null | 描边颜色：参照CSS颜色设置方法，为空没有描边 |
+| color | 字符型 | null | 弹幕颜色：参照CSS颜色设置方法，为 null 不显示此弹幕 |
+| borderColor | 字符型 | null | 描边颜色：参照CSS颜色设置方法，为 null 没有描边 |
 | type | 整型 | 0 | 弹幕类型：0：从右到左（普通）；1：从左到右（逆向）；2：顶部固定；3：底部固定 |
 | startTime | 整型 | option.clock() | 弹幕进入时间：单位：毫秒，默认为[时间基准（option.clock）](option-%E7%BB%93%E6%9E%84)当前时间 |
 | residenceTime | 整型 | 5000 | 弹幕停留时间：单位：毫秒，仅弹幕类型2、3时有效 |
