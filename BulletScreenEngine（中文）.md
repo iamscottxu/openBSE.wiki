@@ -1,3 +1,4 @@
+## 描述
 BulletScreenEngine 是弹幕引擎对象。
 ## 构造方法
 ### 语法
