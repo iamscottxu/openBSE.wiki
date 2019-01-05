@@ -1,5 +1,5 @@
 ## 描述
-清空弹幕列表。清空弹幕列表，包括屏幕上已经出现的弹幕。
+清空弹幕列表。清空弹幕列表，但屏幕上已经出现的弹幕不会被清除。
 ## 语法
 ```Javascript
 bulletScreenEngine.cleanBulletScreenList();
