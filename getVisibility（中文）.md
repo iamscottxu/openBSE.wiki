@@ -7,4 +7,4 @@ var visibility = bulletScreenEngine.getVisibility();
 ## 参数
 无
 ## 返回值
-*布尔型* 指示弹幕是否可见。
+**布尔型** 指示弹幕是否可见。
