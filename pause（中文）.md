@@ -1,8 +1,8 @@
 ## 描述
-开始播放弹幕。
+暂停播放弹幕。暂停播放弹幕是指弹幕播放暂停，所有未出现的弹幕将停止出现，已出现的弹幕停止运动，停止消失。
 ## 语法
 ```Javascript
-bulletScreenEngine.play();
+bulletScreenEngine.pause();
 ```
 ## 参数
 无
