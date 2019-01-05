@@ -58,5 +58,5 @@ You need to installed gulp globally before building it.
 >
 >*Install the exe*
 >
->Download the NodeJS executable](https://nodejs.org/en/download/).
+>Download the [NodeJS executable](https://nodejs.org/en/download/).
 >
