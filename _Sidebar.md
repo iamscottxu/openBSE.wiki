@@ -47,6 +47,7 @@
             <div><a href="option-%E7%BB%93%E6%9E%84">option 结构</a></div>
             <div><a href="bulletScreen-%E7%BB%93%E6%9E%84">bulletScreen 结构</a></div>
             <div><a href="debugInfo-%E7%BB%93%E6%9E%84">debugInfo 结构</a></div>
+            <div><a href="version-%E7%BB%93%E6%9E%84">version 结构</a></div>
           </blockquote>
         </details>
       </blockquote> 
@@ -101,6 +102,7 @@
             <div><a href="option-Structure">option Structure</a></div>
             <div><a href="bulletScreen-Structure">bulletScreen Structure</a></div>
             <div><a href="debugInfo-Structure">debugInfo Structure</a></div>
+            <div><a href="version-Structure">version Structure</a></div>
           </blockquote>
         </details>
       </blockquote> 
