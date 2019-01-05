@@ -1,5 +1,5 @@
 ## 描述
-播放弹幕。
+开始播放弹幕。
 ## 语法
 ```Javascript
 bulletScreenEngine.play();
