@@ -1,1 +1,10 @@
-play（中文）
+## 描述
+播放弹幕。
+## 语法
+```Javascript
+bulletScreenEngine.play();
+```
+## 参数
+无
+## 返回值
+无
