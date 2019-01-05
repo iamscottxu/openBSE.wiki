@@ -1,4 +1,4 @@
-**欢迎来到 BulletScreenEngine 教程 ！**
+**欢迎来到 BulletScreenEngine API参考 ！**
 
 你可以点击下面的链接，以了解你想了解的内容。
 
