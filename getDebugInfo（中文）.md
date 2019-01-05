@@ -2,7 +2,7 @@
 获取调试信息。
 ## 语法
 ```Javascript
-var visibility = bulletScreenEngine.getVisibility();
+var debugInfo = bulletScreenEngine.getDebugInfo();
 ```
 ## 参数
 无
