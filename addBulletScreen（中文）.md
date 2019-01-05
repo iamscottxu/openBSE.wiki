@@ -1,5 +1,5 @@
 ## 描述
-addBulletScreen 方法用于添加弹幕到弹幕列表。
+添加弹幕到弹幕列表。
 ## 语法
 ```JavaScript
 bulletScreenEngine.addBulletScreen(bulletScreen);
