@@ -18,7 +18,7 @@
           <summary><a href="BulletScreenEngine%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href="%E6%96%B9%E6%B3%95">方法</a></summary>
+              <summary><a href="BulletScreenEngine-%E6%96%B9%E6%B3%95">方法</a></summary>
               <blockquote>
                 <div><a href="addBulletScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">addBulletScreen</a></div>
                 <div><a href="play%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">play</a></div>
@@ -34,7 +34,7 @@
               </blockquote>
             </details>
             <details>
-              <summary><a href="%E5%B1%9E%E6%80%A7">属性</a></summary>
+              <summary><a href="BulletScreenEngine-%E5%B1%9E%E6%80%A7">属性</a></summary>
               <blockquote>
                 <div><a href="option%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">option</a></div>
               </blockquote>
@@ -73,7 +73,7 @@
           <summary><a href="BulletScreenEngine-(English)">BulletScreenEngine</a></summary>
           <blockquote>
             <details>
-              <summary><a href="Functions">Functions</a></summary>
+              <summary><a href="BulletScreenEngine-Functions">Functions</a></summary>
               <blockquote>
                 <div><a href="addBulletScreen-(English)">addBulletScreen</a></div>
                 <div><a href="play-(English)">play</a></div>
@@ -89,7 +89,7 @@
               </blockquote>
             </details>
             <details>
-              <summary><a href="Attributes">Attributes</a></summary>
+              <summary><a href="BulletScreenEngine-Attributes">Attributes</a></summary>
               <blockquote>
                 <div><a href="option-(English)">option</a></div>
               </blockquote>
