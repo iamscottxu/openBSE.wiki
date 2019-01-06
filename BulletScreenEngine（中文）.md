@@ -10,7 +10,7 @@ var bulletScreenEngine = new BulletScreenEngine(element, option, renderMode);
 >*必须* 显示弹幕的 Html 元素
 #### **option** [option 结构](option-%E7%BB%93%E6%9E%84)
 >*可选* 全局选项
-#### **renderMode**  字符型
+#### **renderMode**  字符串型
 >*可选* 渲染模式：默认值为“canvas”（推荐），可选“css3”、“webgl”。
 ## 方法
 参见 [BulletScreenEngine 方法](BulletScreenEngine-%E6%96%B9%E6%B3%95)。
