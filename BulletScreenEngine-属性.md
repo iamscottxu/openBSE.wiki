@@ -1,4 +1,4 @@
-BulletScreenEngine 的属性如下。
+BulletScreenEngine 的属性如下：
 
 | 属性 | 类型 | 说明 |
 | - | - | - |
