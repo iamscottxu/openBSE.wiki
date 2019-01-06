@@ -1,6 +1,6 @@
 The BulletScreenEngine has following structures: 
 
-| Structure | Explain |
+| Structure | Description |
 | - | - |
 | [option](option-Structures) | Store global options.  |
 | [bulletScreen](bulletScreen-Structures) | Store bulletScreen info. |
