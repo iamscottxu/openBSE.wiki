@@ -11,7 +11,7 @@ var bulletScreenEngine = new BulletScreenEngine(element, option, renderMode);
 #### **option** [option Structre](option-Structure)
 >*Optional* Global Options
 #### **renderMode** String
->*Optional* Render Mode: The default is value "canvas"(recommended), and else you can choose "css3" and "webgl".
+>*Optional* Render Mode: The default value is "canvas"(recommended), and else you can choose "css3" and "webgl".
 ## Functions
 See [BulletScreenEngine Functions](BulletScreenEngine-Functions).
 ## Attributes
