@@ -1,6 +1,6 @@
 **欢迎来到 BulletScreenEngine wiki ！**
 
-BulletScreenEngine 一个高性能弹幕引擎，简单易用。支持CSS3、Canvas 2D、WebGL渲染方式。支持顶部、底部、逆向弹幕渲染。使用Canvas 2D渲染方式可流程渲染同屏1000条弹幕（可达1600条，与电脑配置有关）。
+BulletScreenEngine 一个高性能弹幕引擎，简单易用。支持CSS3、Canvas 2D、WebGL渲染方式。支持顶部、底部、逆向弹幕渲染。使用Canvas 2D渲染方式可同屏渲染至少1000条弹幕（可达1600条，与电脑配置有关）。
 
 如果你是初学者，请从[教程](%E6%95%99%E7%A8%8B)开始学习。如果你需要详细了解 API ，请点击 [API 参考](API-%E5%8F%82%E8%80%83)。
 
