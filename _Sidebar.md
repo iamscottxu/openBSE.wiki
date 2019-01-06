@@ -97,7 +97,7 @@
             <details>
               <summary><a href="BulletScreenEngine-Attributes">Attributes</a></summary>
               <blockquote>
-                <div><a href="option-Attribute">option</a></div>
+                <div><a href="BulletScreenEngine-option-Attribute">option</a></div>
               </blockquote>
             </details>
           </blockquote>
