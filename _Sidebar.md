@@ -15,7 +15,7 @@
       <summary><a href="API-%E5%8F%82%E8%80%83">API 参考</a></summary>
       <blockquote>
         <details>
-          <summary><a href="BulletScreenEngine%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">BulletScreenEngine</a></summary>
+          <summary><a href="BulletScreenEngine-%E5%AF%B9%E8%B1%A1">BulletScreenEngine 对象</a></summary>
           <blockquote>
             <details>
               <summary><a href="BulletScreenEngine-%E6%96%B9%E6%B3%95">方法</a></summary>
@@ -73,7 +73,7 @@
       <summary><a href="API-reference">API reference</a></summary>
       <blockquote>
         <details>
-          <summary><a href="BulletScreenEngine-(English)">BulletScreenEngine</a></summary>
+          <summary><a href="BulletScreenEngine-Object">BulletScreenEngine Object</a></summary>
           <blockquote>
             <details>
               <summary><a href="BulletScreenEngine-Functions">Functions</a></summary>
