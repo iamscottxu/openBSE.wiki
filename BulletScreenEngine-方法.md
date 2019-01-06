@@ -1,6 +1,6 @@
 BulletScreenEngine 的方法如下。
 
-| 方法 | 说明 |
+| 方法 | 描述 |
 | - | - |
 | [addBulletScreen](addBulletScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89) | 添加弹幕到弹幕列表。 |
 | [play](play%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89) | 开始播放弹幕。 |
