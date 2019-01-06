@@ -20,20 +20,20 @@
             <details>
               <summary><a href="BulletScreenEngine-%E6%96%B9%E6%B3%95">方法</a></summary>
               <blockquote>
-                <div><a href="addBulletScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">addBulletScreen</a></div>
-                <div><a href="play%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">play</a></div>
-                <div><a href="pause%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">pause</a></div>
-                <div><a href="cleanBulletScreenList%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">cleanBulletScreenList</a></div>
-                <div><a href="cleanBulletScreenListOnScreen%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">cleanBulletScreenListOnScreen</a></div>
-                <div><a href="stop%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">stop</a></div>
-                <div><a href="hide%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">hide</a></div>
-                <div><a href="show%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">show</a></div>
-                <div><a href="setOpacity%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">setOpacity</a></div>
-                <div><a href="getOpacity%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getOpacity</a></div>
-                <div><a href="getVisibility%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVisibility</a></div>
-                <div><a href="getRenderMode%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getRenderMode</a></div>
-                <div><a href="getDebugInfo%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getDebugInfo</a></div>
-                <div><a href="getVersion%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVersion</a></div>
+                <div><a href="BulletScreenEngine-addBulletScreen-%E6%96%B9%E6%B3%95">addBulletScreen</a></div>
+                <div><a href="BulletScreenEngine-play-%E6%96%B9%E6%B3%95">play</a></div>
+                <div><a href="BulletScreenEngine-pause-%E6%96%B9%E6%B3%95">pause</a></div>
+                <div><a href="BulletScreenEngine-cleanBulletScreenList-%E6%96%B9%E6%B3%95">cleanBulletScreenList</a></div>
+                <div><a href="BulletScreenEngine-cleanBulletScreenListOnScreen-%E6%96%B9%E6%B3%95">cleanBulletScreenListOnScreen</a></div>
+                <div><a href="BulletScreenEngine-stop-%E6%96%B9%E6%B3%95">stop</a></div>
+                <div><a href="BulletScreenEngine-hide-%E6%96%B9%E6%B3%95">hide</a></div>
+                <div><a href="BulletScreenEngine-show-%E6%96%B9%E6%B3%95">show</a></div>
+                <div><a href="BulletScreenEngine-setOpacity-%E6%96%B9%E6%B3%95">setOpacity</a></div>
+                <div><a href="BulletScreenEngine-getOpacity-%E6%96%B9%E6%B3%95">getOpacity</a></div>
+                <div><a href="BulletScreenEngine-getVisibility-%E6%96%B9%E6%B3%95">getVisibility</a></div>
+                <div><a href="BulletScreenEngine-getRenderMode-%E6%96%B9%E6%B3%95">getRenderMode</a></div>
+                <div><a href="BulletScreenEngine-getDebugInfo-%E6%96%B9%E6%B3%95">getDebugInfo</a></div>
+                <div><a href="BulletScreenEngine-getVersion-%E6%96%B9%E6%B3%95">getVersion</a></div>
               </blockquote>
             </details>
             <details>
