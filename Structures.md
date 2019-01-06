@@ -1,4 +1,4 @@
-BulletScreenEngine has following structures: 
+The BulletScreenEngine has following structures: 
 
 | Structure | Explain |
 | - | - |
