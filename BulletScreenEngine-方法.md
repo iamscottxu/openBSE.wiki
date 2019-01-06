@@ -1,4 +1,4 @@
-BulletScreenEngine 的方法如下。
+BulletScreenEngine 的方法如下：
 
 | 方法 | 描述 |
 | - | - |
