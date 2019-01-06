@@ -37,7 +37,7 @@
               </blockquote>
             </details>
             <details>
-              <summary><a href="BulletScreenEngine-%E5%B1%9E%E6%80%A7">属性</a></summary>
+              <summary><a href="BulletScreenEngine-option-%E5%B1%9E%E6%80%A7">属性</a></summary>
               <blockquote>
                 <div><a href="option%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">option</a></div>
               </blockquote>
