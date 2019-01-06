@@ -1,5 +1,5 @@
 ## 描述
-设置弹幕透明度。
+设置弹幕不透明度。
 ## 语法
 ```Javascript
 bulletScreenEngine.setOpacity(opacity);
