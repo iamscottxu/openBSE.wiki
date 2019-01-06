@@ -1,5 +1,5 @@
 ## 描述
-获取弹幕透明度。
+获取弹幕不透明度。
 ## 语法
 ```Javascript
 var opacity = bulletScreenEngine.getOpacity();
