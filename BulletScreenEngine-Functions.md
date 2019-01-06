@@ -2,11 +2,11 @@ The BulletScreenEngine has following functions:
 
 | Function | Description |
 | - | - |
-| [addBulletScreen](BulletScreenEngine-addBulletScreen-Function) | Add bullet-screen to bullet-screen list. |
+| [addBulletScreen](BulletScreenEngine-addBulletScreen-Function) | Add a bullet-screen to the bullet-screen list. |
 | [play](BulletScreenEngine-play-Function) | Start playing bullet-screens. |
 | [pause](BulletScreenEngine-pause-Function) | Pause playing bullet-screens. |
-| [cleanBulletScreenList](BulletScreenEngine-cleanBulletScreenList-Function) | Make bullet-screen list empty. |
-| [cleanBulletScreenListOnScreen](BulletScreenEngine-cleanBulletScreenListOnScreen-Function) | Make screen empty. |
+| [cleanBulletScreenList](BulletScreenEngine-cleanBulletScreenList-Function) | Make the bullet-screen list empty. |
+| [cleanBulletScreenListOnScreen](BulletScreenEngine-cleanBulletScreenListOnScreen-Function) | Make the screen empty. |
 | [stop](BulletScreenEngine-stop-Function) | Stop playing bullet-screens. |
 | [hide](BulletScreenEngine-hide-Function) | Hide bullet-screens. |
 | [show](BulletScreenEngine-show-Function) | Show bullet-screens. |
