@@ -1,3 +1,7 @@
+## [v1.2 (1/6/2019)](https://github.com/iamscottxu/BulletScreenEngine/releases/tag/v1.2)
+* Fix the bug of the stop function;
+* Add the function of setting transparency.
+
 ## [v1.1 (1/4/2019)](https://github.com/iamscottxu/BulletScreenEngine/releases/tag/v1.1)
 * Optimize the code. 
 
