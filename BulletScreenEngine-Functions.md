@@ -10,9 +10,9 @@ The BulletScreenEngine has following functions:
 | [stop](BulletScreenEngine-stop-Function) | Stop playing bullet-screens. |
 | [hide](BulletScreenEngine-hide-Function) | Hide bullet-screens. |
 | [show](BulletScreenEngine-show-Function) | Show bullet-screens. |
-| [setOpacity](BulletScreenEngine-setOpacity-Function) | Set the opacity of all bullet-screens. |
-| [getOpacity](BulletScreenEngine-getOpacity-Function) | Get the opacity of all bullet-screens. |
-| [getVisibility](BulletScreenEngine-getVisibility-Function) | Get the visibility of all bullet-screens. |
+| [setOpacity](BulletScreenEngine-setOpacity-Function) | Set opacity of all bullet-screens. |
+| [getOpacity](BulletScreenEngine-getOpacity-Function) | Get opacity of all bullet-screens. |
+| [getVisibility](BulletScreenEngine-getVisibility-Function) | Get visibility of all bullet-screens. |
 | [getRenderMode](BulletScreenEngine-getRenderMode-Function) | Get the render mode. |
 | [getDebugInfo](BulletScreenEngine-getDebugInfo-Function) | Get debug informations. |
 | [getVersion](BulletScreenEngine-getVersion-Function) | Get version informations. |
