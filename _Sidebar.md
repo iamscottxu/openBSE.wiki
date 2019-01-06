@@ -28,7 +28,10 @@
                 <div><a href="stop%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">stop</a></div>
                 <div><a href="hide%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">hide</a></div>
                 <div><a href="show%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">show</a></div>
+                <div><a href="setOpacity%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">setOpacity</a></div>
+                <div><a href="getOpacity%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getOpacity</a></div>
                 <div><a href="getVisibility%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVisibility</a></div>
+                <div><a href="getRenderMode%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getRenderMode</a></div>
                 <div><a href="getDebugInfo%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getDebugInfo</a></div>
                 <div><a href="getVersion%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">getVersion</a></div>
               </blockquote>
@@ -83,7 +86,10 @@
                 <div><a href="stop-(English)">stop</a></div>
                 <div><a href="hide-(English)">hide</a></div>
                 <div><a href="show-(English)">show</a></div>
+                <div><a href="setOpacity-(English)">setOpacity</a></div>
+                <div><a href="getOpacity-(English)">getOpacity</a></div>
                 <div><a href="getVisibility-(English)">getVisibility</a></div>
+                <div><a href="getRenderMode-(English)">getRenderMode</a></div>
                 <div><a href="getDebugInfo-(English)">getDebugInfo</a></div>
                 <div><a href="getVersion-(English)">getVersion</a></div>
               </blockquote>
