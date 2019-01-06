@@ -2,5 +2,5 @@
 
 You can click the link below for details.
 
-* [BulletScreenEngine](BulletScreenEngine-(English))
+* [BulletScreenEngine Object](BulletScreenEngine-Object)
 * [Structures](Structures)
