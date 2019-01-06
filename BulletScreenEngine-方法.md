@@ -10,8 +10,8 @@ BulletScreenEngine 的方法如下：
 | [stop](BulletScreenEngine-stop-%E6%96%B9%E6%B3%95) | 停止播放弹幕。 |
 | [hide](BulletScreenEngine-hide-%E6%96%B9%E6%B3%95) | 隐藏弹幕。 |
 | [show](BulletScreenEngine-show-%E6%96%B9%E6%B3%95) | 显示弹幕。 |
-| [setOpacity](BulletScreenEngine-setOpacity-%E6%96%B9%E6%B3%95) | 设置弹幕透明度。 |
-| [getOpacity](BulletScreenEngine-getOpacity-%E6%96%B9%E6%B3%95) | 获取弹幕透明度。 |
+| [setOpacity](BulletScreenEngine-setOpacity-%E6%96%B9%E6%B3%95) | 设置弹幕不透明度。 |
+| [getOpacity](BulletScreenEngine-getOpacity-%E6%96%B9%E6%B3%95) | 获取弹幕不透明度。 |
 | [getVisibility](BulletScreenEngine-getVisibility-%E6%96%B9%E6%B3%95) | 获取弹幕可见性。 |
 | [getRenderMode](BulletScreenEngine-getRenderMode-%E6%96%B9%E6%B3%95) | 获取渲染模式。 |
 | [getDebugInfo](BulletScreenEngine-getDebugInfo-%E6%96%B9%E6%B3%95) | 获取播放状态。 |
