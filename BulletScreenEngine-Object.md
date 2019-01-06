@@ -7,7 +7,7 @@ var bulletScreenEngine = new BulletScreenEngine(element, option, renderMode);
 ```
 ### Parameters
 #### **element** [Element Object](https://developer.mozilla.org/en-US/docs/Web/API/Element)
->*Required* A html element using show bullet-screens
+>*Required* A html element using show bullet-screens.
 #### **option** [option Structre](option-Structure)
 >*Optional* Global Options
 #### **renderMode** String
