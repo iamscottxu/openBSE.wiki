@@ -1,10 +1,10 @@
 You can click [here](https://github.com/iamscottxu/BulletScreenEngine/releases/tag/v1.1) to download latest release version. You also can install NPM package using following commands.
 ```Bash
-> npm install bullet-screen-engine
+> npm install openbse
 ```
 If you want rebuild BulletScreenEngine, execute the following command.
 ```Bash
-> cd node_modules/bullet-screen-engine
+> cd node_modules/openbse
 > npm install
 > npm run build
 ```
