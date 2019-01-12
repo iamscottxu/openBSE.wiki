@@ -70,7 +70,7 @@
       </blockquote>
     </details>
     <details>
-      <summary><a href="API-reference">API reference</a></summary>
+      <summary><a href="API-reference">API reference (v1.x)</a></summary>
       <blockquote>
         <details>
           <summary><a href="BulletScreenEngine-Object">BulletScreenEngine Object</a></summary>
