@@ -1,4 +1,4 @@
-**Welcome to the BulletScreenEngine Tutorial!**
+**Welcome to the openBSE Tutorial!**
 
 You can click the link below for details.
 
