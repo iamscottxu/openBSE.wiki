@@ -12,6 +12,8 @@
       </blockquote>
     </details>
     <div><a href="https://iamscottxu.github.io/openBSE/docs/2.0-Beta/">API 参考</a></div>
+    <div><a href="FAQ%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">FAQ</a></div>
+    <div><a href="%E6%9B%B4%E6%96%B0%E5%8E%86%E5%8F%B2">更新历史</a></div>
     <details>
       <summary><a href="API-%E5%8F%82%E8%80%83">API 参考（v1.x）</a></summary>
       <blockquote>
@@ -56,8 +58,6 @@
         </details>
       </blockquote> 
     </details>
-    <div><a href="FAQ%EF%BC%88%E4%B8%AD%E6%96%87%EF%BC%89">FAQ</a></div>
-    <div><a href="%E6%9B%B4%E6%96%B0%E5%8E%86%E5%8F%B2">更新历史</a></div>
   </blockquote>
   <div>English</div>
   <blockquote>
@@ -71,6 +71,8 @@
       </blockquote>
     </details>
     <div><a href="https://iamscottxu.github.io/openBSE/docs/2.0-Beta/">API reference</a></div>
+    <div><a href="FAQ-(English)">FAQ</a></div>
+    <div><a href="Update-history">Update history</a></div>
     <details>
       <summary><a href="API-reference">API reference (v1.x)</a></summary>
       <blockquote>
@@ -115,7 +117,5 @@
         </details>
       </blockquote> 
     </details>
-    <div><a href="FAQ-(English)">FAQ</a></div>
-    <div><a href="Update-history">Update history</a></div>
   </blockquote>
 </div>
