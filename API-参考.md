@@ -1,4 +1,4 @@
-**欢迎来到 BulletScreenEngine API参考 ！**
+**以下是v1.x版本 API 参考，最新版本 API 参考请点击[这里](https://iamscottxu.github.io/openBSE/docs/2.0-Beta/)查看。**
 
 你可以点击下面的链接，以了解你想了解的内容。
 
