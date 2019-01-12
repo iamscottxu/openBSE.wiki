@@ -12,6 +12,7 @@
       </blockquote>
     </details>
     <details>
+      <summary><a href="https://iamscottxu.github.io/openBSE/docs/2.0-Beta/">API 参考</a></summary>
       <summary><a href="API-%E5%8F%82%E8%80%83">API 参考（v1.x）</a></summary>
       <blockquote>
         <details>
