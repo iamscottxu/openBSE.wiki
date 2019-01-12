@@ -70,6 +70,7 @@
         <div><a href="Development-and-debugging">Development and debugging</a></div>
       </blockquote>
     </details>
+    <div><a href="https://iamscottxu.github.io/openBSE/docs/2.0-Beta/">API reference</a></div>
     <details>
       <summary><a href="API-reference">API reference (v1.x)</a></summary>
       <blockquote>
